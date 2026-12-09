@@ -17,9 +17,11 @@ backend. Other DARMA projects consume its public headers and CMake package.
   editing a sibling repository. Treat proposals and reviews as read-only unless
   edits are requested.
 - **Keep code direct.** Match nearby style, prefer clear names and shallow
-  control flow, and comment on why a constraint exists. Avoid speculative
-  abstractions and broad catches that hide failures. Remove code your change
-  makes unreachable or unused.
+  control flow, and avoid speculative abstractions and broad catches that hide
+  failures. Remove code your change makes unreachable or unused.
+- **Keep comments brief.** Keep each comment to one line (`//` in C++). Explain
+  why a constraint or non-obvious choice exists. Omit comments that restate the
+  code.
 
 ## Contracts
 
